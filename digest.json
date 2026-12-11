@@ -1,6 +1,427 @@
 {
   "entries": [
     {
+      "label": "오후 3시 다이제스트 · 2026-12-11",
+      "createdAt": "2026-12-11T11:25:05.281564Z",
+      "categories": [
+        {
+          "category": "부동산",
+          "sections": [
+            {
+              "source": "한국경제",
+              "items": [
+                {
+                  "title": "하안주공 시공사 속속 확정…新 주거벨트로",
+                  "url": "https://www.hankyung.com/article/2026121149651",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "연희동에 모아타운 550가구 짓는다",
+                  "url": "https://www.hankyung.com/article/2026121149641",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
+                  "url": "https://www.hankyung.com/article/2026121145536",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "재건축·재개발 속도 붙을까…신탁사 발목 잡던 제도 손질",
+                  "url": "https://www.hankyung.com/article/202612114197i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "과천·분당·용인 집값도 떨어졌다",
+                  "url": "https://www.hankyung.com/article/2026121028431",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "민간 미분양 매입가격, 착공 빠르면 높여준다",
+                  "url": "https://www.hankyung.com/article/2026121026041",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "재개발 '공공전환' 유도…인센티브 확대할 듯",
+                  "url": "https://www.hankyung.com/article/2026121025991",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            },
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "2027년 주택시장, '착공 실적'이 성패 가를 변수",
+                  "url": "https://www.econovill.com/news/articleView.html?idxno=760517",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[단독] 바스티언운용, 무인가 사모사채 수수료 15억 '기관주의' 제재",
+                  "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7576",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "평균 자산 9억이라는데 “서울 산다고 다 부자 아니네”…속사정 봤더니",
+                  "url": "https://www.sedaily.com/article/20125831?ref=naver",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[폴리Shorts] \"내년 경제, 최악의 해\" 주식 → 금융 → 부동산 순으로 무...",
+                  "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750592",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[굿모닝! 이 법안] 기업형첨단도시 조성·육성 특별법안 대기 중",
+                  "url": "https://www.goodkyung.com/news/articleView.html?idxno=294424",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "244억 주고 샀는데 반년 넘게 '텅텅'…손예진 빌딩의 반전",
+                  "url": "https://www.edaily.co.kr/News/Read?newsId=03958966645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "한화갤러리아, 파이브가이즈 매각…김동선 사업 재편 속도",
+                  "url": "https://www.sentv.co.kr/article/view/sentv202612110100",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "금융",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "2026한국광고대상 최우수상 - 퇴직연금의 우수한 경쟁력을 ‘답 하나’...",
+                  "url": "https://www.hankookilbo.com/news/article/A2026121117360004313?did=NA",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "미 긴축 우려·AI 경계감에 위험회피 확산…외국인 국내 증시자금 152억...",
+                  "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69413",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "조원태, 한진칼 최대주주 탈환…막 내린 호반 '한 달 천하'",
+                  "url": "https://www.sidae.com/article/2026121120005418037",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "김동철 한전 사장, 대한전기학회 특별공로상 수상…전력산업 위기 극복...",
+                  "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171734",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "최태원, AI거품론 일축…선제적 대응 강조",
+                  "url": "https://news.dealsitetv.com/articles/179975",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "충북도 내년 살림살이 손질…'16억3791만원' 삭감",
+                  "url": "https://www.bzeronews.com/news/articleView.html?idxno=826712",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "전북경찰, '2026년 전기통신금융사기 근절 추진 결산 보고회' 개최",
+                  "url": "http://www.jeollailbo.com/news/articleView.html?idxno=819529",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "대전 대청호 마을, 대덕 기후산업 모델로 '우뚝'",
+                  "url": "https://www.pressian.com/pages/articles/2026121117401378712?utm_source=naver&utm_medium=search",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "보험금 1억 노려 친동생 살해한 50대 징역 30년",
+                  "url": "http://www.fins.co.kr/news/articleView.html?idxno=110921",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "문지윤 ‘터치 아웃이야’[포토]",
+                  "url": "https://www.xportsnews.com/article/2228204",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "이나연 ‘토스’[포토]",
+                  "url": "https://www.xportsnews.com/article/2228209",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "강소휘 ‘연타로 공격’[포토]",
+                  "url": "https://www.xportsnews.com/article/2228208",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "강소휘 ‘득점이 안나온다’[포토]",
+                  "url": "https://www.xportsnews.com/article/2228207",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "모마 ‘온 힘을 다해서’[포토]",
+                  "url": "https://www.xportsnews.com/article/2228216",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "증권",
+          "sections": [
+            {
+              "source": "한국경제",
+              "items": [
+                {
+                  "title": "금융위기도 아닌데 반토막 난 증시…반등의 조건은",
+                  "url": "https://www.hankyung.com/article/202612102319i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목",
+                  "url": "https://www.hankyung.com/article/2026121150951",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "조슈아 크랩 \"韓 증시 AI에 국한된 것 아냐…방산·금융도 매력\"",
+                  "url": "https://www.hankyung.com/article/2026121150901",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "이젠 돈줄 말라 못 짓는다…AI 인프라 신용위기 확산",
+                  "url": "https://www.hankyung.com/article/2026121151011",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "3조 넘게 던진 외국인…5천피 또 위태",
+                  "url": "https://www.hankyung.com/article/2026121151051",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[마감시황] 코스피 5% 하락한 '검은 금요일'...보안 새내기주는 3배 폭등",
+                  "url": "https://www.hankyung.com/article/202612114744i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "\"반도체 하락에 3배 베팅\"…초고수 서학개미의 선택은",
+                  "url": "https://www.hankyung.com/article/202612114384i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            },
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "미 긴축 우려·AI 경계감에 위험회피 확산…외국인 국내 증시자금 152억...",
+                  "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69413",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "조원태, 한진칼 최대주주 탈환…막 내린 호반 '한 달 천하'",
+                  "url": "https://www.sidae.com/article/2026121120005418037",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "'AI 자금난 우려' 코스피 강타…5%대 하락",
+                  "url": "http://www.yonhapnewstv.co.kr/news/MYH20261211201617zqJ",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "조원태 최대주주 탈환… '경영권 방어' 암초 곳곳",
+                  "url": "https://m.skyedaily.com/news_view.html?ID=316099",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[분석] 한화솔루션, 한화임팩트 PRS 7495억 유동화…재무구조 개선 속도",
+                  "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306470",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[데스틴파워 IPO] 혹한기 뚫었지만 공모가 하단 이하…반전 무기는 실적...",
+                  "url": "https://dealsite.co.kr/articles/174549",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "\"삼전닉스 버티면 전원주처럼 된다\" 전문가의 조언은",
+                  "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190273.html",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "산업",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "해외 57개국 진출한 BBQ, 프랜차이즈산업발전 대통령 표창",
+                  "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211500310?wlog_tag3=naver",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "충북 제조업 'AI 전환' 본격화…대학·기업 공동연구 확대",
+                  "url": "https://www.bzeronews.com/news/articleView.html?idxno=826675",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "'초저가 뷰티' 올라탄 애경산업…다이소 전용 브랜드로 내수 돌파",
+                  "url": "https://www.mediapen.com/news/view/1144174",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "통신망이 사람 안전까지 살핀다… LG유플러스, 6G 서비스 청사진 제시",
+                  "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364235",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "호주 기후장관이 주목한 고려아연… 30년 제련사업서 청정에너지로 영토...",
+                  "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364237",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "화이자발 악재에 흔들린 디앤디파마텍 … MASH 신약으로 돌파구 찾나",
+                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150294.html",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "금호석유화학, 공급망·지배구조 개선 성과… 국내외 ESG 평가 선전",
+                  "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364234",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "미 긴축 우려·AI 경계감에 위험회피 확산…외국인 국내 증시자금 152억...",
+                  "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69413",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "조원태, 한진칼 최대주주 탈환…막 내린 호반 '한 달 천하'",
+                  "url": "https://www.sidae.com/article/2026121120005418037",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "두산, 태국에 하이엔드 CCL 공장 착공… 동남아 첫 생산거점",
+                  "url": "https://www.newscj.com/news/articleView.html?idxno=3456857",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "'AI 자금난 우려' 코스피 강타…5%대 하락",
+                  "url": "http://www.yonhapnewstv.co.kr/news/MYH20261211201617zqJ",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "미추홀구의회, 외식업중앙회 미추홀구지부와 간담회",
+                  "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779719",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
+                  "url": "https://www.yna.co.kr/view/AKR20261211172900017?input=1195m",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "청주 농촌조직 52곳 성장…'푸르장' 누적 매출 9억 돌파",
+                  "url": "https://www.bzeronews.com/news/articleView.html?idxno=826682",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "글로벌경제",
+          "sections": [
+            {
+              "source": "한국경제",
+              "items": [
+                {
+                  "title": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
+                  "url": "https://www.hankyung.com/article/2026121151071",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
+                  "url": "https://www.hankyung.com/article/2026121151081",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "블랙록 CIO \"美 기준금리 인상, AI 과열 냉각 효과 미미…서민만 부담\"",
+                  "url": "https://www.hankyung.com/article/2026121142057",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "'AI 투자 어쩌나' 공포 덮친 이유가…미국서 또 악재 터졌다",
+                  "url": "https://www.hankyung.com/article/2026121138777",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "'집 보러 오는 사람이 없어요'…7% 이자에 질린 미국인들 결국",
+                  "url": "https://www.hankyung.com/article/202612113576i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "中딥시크, 상하이증시 상장 추진…목표 기업가치 2500억달러",
+                  "url": "https://www.hankyung.com/article/2026121135547",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "\"중국 자동차는 안 돼\"…美, 전세계 미군기지서 퇴출 추진",
+                  "url": "https://www.hankyung.com/article/202612113444H",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            },
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "미 긴축 우려·AI 경계감에 위험회피 확산…외국인 국내 증시자금 152억...",
+                  "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69413",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "최태원, AI거품론 일축…선제적 대응 강조",
+                  "url": "https://news.dealsitetv.com/articles/179975",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "최태원 \"주요국 금리 따라가나\" 질문에…신현송 \"기계적 대응 안 해\"",
+                  "url": "http://www.joseilbo.com/news/news_read.php?uid=581652&class=1&grp=",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "한국-호주 탈탄소 협력 사례로 ‘고려아연’ 등장…30년 인연 주목",
+                  "url": "https://www.donga.com/news/Economy/article/all/20261211/135187008/1",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[더나은미래 경제브리핑] 최태원 “앞으로도 AI 반도체 수요 이상 없을...",
+                  "url": "https://futurechosun.com/?p=169464",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "[기획] 개인 채권투자 확대…은행채·특수채 선호",
+                  "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669877",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                },
+                {
+                  "title": "주가로 읽는 K-뷰티 대표주: 외국인, 전방위 매수...에이피알 '관망'",
+                  "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313371",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 500: Internal Server Error)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "label": "오전 7시 다이제스트 · 2026-12-11",
       "createdAt": "2026-12-10T21:28:18.732722Z",
       "categories": [
