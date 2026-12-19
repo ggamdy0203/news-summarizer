@@ -2,47 +2,87 @@
   "entries": [
     {
       "label": "오후 3시 다이제스트 · 2026-12-19",
-      "createdAt": "2026-12-19T06:02:56.343792Z",
+      "createdAt": "2026-12-19T08:56:27.968282Z",
       "categories": [
         {
           "category": "부동산",
           "sections": [
             {
+              "source": "한국경제",
+              "items": [
+                {
+                  "title": "20년 보유한 아파트, 이제는 양도세 혜택이 없다고? [고인선의 택스인사이트]",
+                  "url": "https://www.hankyung.com/article/202612188211i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "'매출 49조 증발' 그게 끝이 아니었다…연쇄폐업에 비명 [얼어붙은 공사판上]",
+                  "url": "https://www.hankyung.com/article/2026121883406",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
+                  "url": "https://www.hankyung.com/article/202612189548i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "대우건설, 3.2조 파푸아뉴기니 LNG 플랜트 수주",
+                  "url": "https://www.hankyung.com/article/2026121895271",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "압구정3·목동8단지 1.3만가구 재건축 '탄력'",
+                  "url": "https://www.hankyung.com/article/2026121893811",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "서울 전역·경기 12곳 토허구역 내년 6월까지 연장",
+                  "url": "https://www.hankyung.com/article/2026121893821",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "월세 2000만원 나왔는데…이준호, 175억 강남 빌딩 허문다 [집코노미-핫!부동산]",
+                  "url": "https://www.hankyung.com/article/2026121878167",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                }
+              ]
+            },
+            {
               "source": "네이버 뉴스",
               "items": [
                 {
-                  "title": "재초환 부담에 강남 재건축 단지 하락세↑…조합들 \"폐지하라\" 반발",
-                  "url": "https://www.mediapen.com/news/view/1145991",
+                  "title": "원빈·이나영 부부, 청담동 빌딩 8년 만에 약 432억원 추산...3배 가까운...",
+                  "url": "http://www.tvdaily.co.kr/read.php3?aid=17976692231814082002",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "1년 동안 집주인에게 주는 돈만 2044만원... 서울 아파트 월세 또 역대 ...",
-                  "url": "https://www.insight.co.kr/news/586791",
+                  "title": "최상층 내주는 아파트⋯지방 정비사업까지 번진 ‘스카이 커뮤니티’",
+                  "url": "https://www.etoday.co.kr/news/view/2662553",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[부동산 캘린더] 다음 주 전국 3900가구 분양…남한산성입구역 한신더휴...",
-                  "url": "https://www.jasm.co.kr/news/view/328680/?sc=Naver",
+                  "title": "韓 재산 세수 비중 OECD 1위, 왜? [김경민의 부동산NOW]",
+                  "url": "https://www.mk.co.kr/article/12237808",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "은행권 대출 건전성 4년 넘게 악화…중기 연체율 3.5배 급등",
-                  "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372437",
+                  "title": "GTX 호재 믿고 집 샀다간 낭패…전문가 콕 찍은 '이 동네'",
+                  "url": "https://www.hankyung.com/article/202612086758i",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "\"망설이다 놓쳤다\" 4억 줘도 못 산다...31개월간 오른 서울 빌라 [부동산...",
-                  "url": "https://www.fnnews.com/news/202612181302103259",
+                  "title": "토지거래허가구역 내년 6월까지 연장…세입자 있는 주택 매매는?",
+                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637771",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "은마아파트 지난달 거래가 30억 원 아래로…재초환 부담 분석",
-                  "url": "https://www.munhwa.com/article/11639898?ref=naver",
+                  "title": "“왜 하필 성수동?” 비웃음 받던 투자…이승엽, 293억 빌딩 1167억 됐다...",
+                  "url": "https://www.sportsseoul.com/news/read/1657633?ref=naver",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
-                  "url": "https://www.mk.co.kr/article/12238348",
+                  "title": "[분양 한눈에] 서울·인천 청약 ‘숨고르기’…전국 10곳 3929가구 공급",
+                  "url": "https://www.g-enews.com/view.php?ud=2026121915295966792aa6f4cdad_1",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 }
               ]
@@ -56,73 +96,73 @@
               "source": "네이버 뉴스",
               "items": [
                 {
-                  "title": "[서학개미 레이더] 마이크론 주가 6.22% 털렸다…삼성·하이닉스 제자리",
-                  "url": "http://coinreaders.com/279965",
+                  "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+                  "url": "https://www.mk.co.kr/article/12238405",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "한은 이전 논란에 입 연 BIS… “중앙은행 독립성이 통화정책 보호”",
-                  "url": "https://www.dt.co.kr/article/12101420?ref=naver",
+                  "title": "MG신용정보, 공인전자문서센터 지정…새마을금고 디지털화 속도 낸다",
+                  "url": "https://www.apnews.kr/news/articleView.html?idxno=3054386",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[ESG경영 사례분석] 애큐온저축은행, SBTi 목표 달성에도 내부·금융배출...",
-                  "url": "https://www.news2day.co.kr/article/20261215500176",
+                  "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
+                  "url": "https://www.mk.co.kr/article/12238404",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌...",
-                  "url": "https://www.hankyung.com/article/2026121883486",
+                  "title": "북한, 바이낸스 해킹 위해 '유령 회사' 차려…내부 AI 코딩 도구 접근",
+                  "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237260",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[금시세] 국제 금값 순금 18k 등 가격은?",
-                  "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114182",
+                  "title": "해킹범 징역 최대10년→20년…피해은닉한 기업엔 매출 3% 과징금",
+                  "url": "https://www.mk.co.kr/article/12238399",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[임종룡 2기 우리금융⑤] 비은행 확장 주도한 임원 5명 승진…투자 성적...",
-                  "url": "https://thetracker.co.kr/View.aspx?No=4365150",
+                  "title": "트론(TRX), 글로벌 결제 연합 출범…은행과 스테이블코인 연결한다",
+                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637795",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[임종룡 2기 우리금융④] 4대 은행 중 우리은행만 행장 연임…해킹·해...",
-                  "url": "https://thetracker.co.kr/View.aspx?No=4365137",
+                  "title": "KB자산운용 대표 후보에 이현경···미래에셋 AI 운용 전문가 영입",
+                  "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262531",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "월드 뉴스 브리프 (기준일시: 2026년 12월 19일 토요일 10:00)",
-                  "url": "http://www.ifs.or.kr/bbs/board.php?bo_table=globalnewsfocus&wr_id=567",
+                  "title": "남양주시 전국 최초 ‘아파트과’ 신설 ... 민선 9기 공약 실행 본격화",
+                  "url": "https://www.metroseoul.co.kr/article/20261218500499",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
-                  "url": "https://biz.sbs.co.kr/article_hub/20000353875?division=NAVER",
+                  "title": "[부고] 오미영씨(한국주택금융공사 전 부실장) 부친상",
+                  "url": "https://www.public25.com/news/articleView.html?idxno=60523",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "이 대통령 \"한은 이전, 정책 독립성이 예외 근거 될 수 없어\"",
-                  "url": "https://www.econovill.com/news/articleView.html?idxno=761552",
+                  "title": "96-97 총파업 30년, 오늘의 투쟁을 묻다",
+                  "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510499",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "김태한 BNK경남은행장 연임…BNK시스템 배진호 내정",
-                  "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670364",
+                  "title": "신용보증기금, 한국행정학회와 공동 학술포럼",
+                  "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420167",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[데스크칼럼] 한국은행 옮긴다고 세종이 금융도시 되나",
-                  "url": "https://www.ddaily.co.kr/page/view/2026121914244666813",
+                  "title": "'레오 21점·서브 9개' 현대캐피탈, KB 꺾고 하루 만에 1위 탈환",
+                  "url": "https://www.jemin.com/news/articleView.html?idxno=853285",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "내년 1월 21일부터 복지급여 '신청주의' 바뀐다…기초연금·장애인연금...",
-                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637778",
+                  "title": "은행 직원 신고로 보이스피싱 피해 막아...감사장 수여",
+                  "url": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=292135",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "국가장학금 1차 신청 1월 7일 오후 6시 마감…지원구간 10개에서 5개로 ...",
-                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637775",
+                  "title": "수십억 원의 부도와 16년의 재기… 『세상이 엿 같아도 나는 행복해』 ...",
+                  "url": "https://www.cfnews.kr/news/article.html?no=114458",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 }
               ]
@@ -133,42 +173,82 @@
           "category": "증권",
           "sections": [
             {
+              "source": "한국경제",
+              "items": [
+                {
+                  "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+                  "url": "https://www.hankyung.com/article/2026121893846",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+                  "url": "https://www.hankyung.com/article/2026121883486",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
+                  "url": "https://www.hankyung.com/article/202612190129i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
+                  "url": "https://www.hankyung.com/article/202612189036i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "\"코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야\"",
+                  "url": "https://www.hankyung.com/article/202612176918i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "반등장 주도주, 7번 중 6번 바뀌었다…삼전·하닉 대신 주목할 업종은",
+                  "url": "https://www.hankyung.com/article/202612188957i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "미 증시 반등에도 힘 못받은 코스피…마이크론 '셀 온'에 상승 탄력 꺾였다",
+                  "url": "https://www.hankyung.com/article/202612189199i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                }
+              ]
+            },
+            {
               "source": "네이버 뉴스",
               "items": [
                 {
-                  "title": "비트코인도 증권사 통해 거래하나…디지털자산 중개업 도입 윤곽",
-                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637768",
+                  "title": "[마켓 뷰] 서학개미, 12월에도 美주식 3조 순매수…'속슬' 밀리고 엔비디...",
+                  "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9808",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[임종룡 2기 우리금융⑤] 비은행 확장 주도한 임원 5명 승진…투자 성적...",
-                  "url": "https://thetracker.co.kr/View.aspx?No=4365150",
+                  "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+                  "url": "https://www.mk.co.kr/article/12238408",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "코인도 주식처럼 위탁매매 길 열리나…디지털자산기본법에 중개시장 주...",
-                  "url": "https://www.gokorea.kr/news/articleView.html?idxno=889837",
+                  "title": "\"매출 366% 폭증했는데 장중 11% 폭락\"… 삼전·하이닉스 개미들에 날아...",
+                  "url": "https://www.fnnews.com/news/202612191726480618",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "토큰 전환, 주주 권리 그대로일 때만…SEC ‘불집행’",
-                  "url": "http://coinreaders.com/279957",
+                  "title": "삼성E&A·DL이앤씨·IPARK현산, 3개년 주주환원 정책 종료…내년엔?",
+                  "url": "https://bizhankook.com/articles/samsung-dl-hdc-shareholder-policy-end.html",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[2026결산/증권] 1만피 꿈에서 증안펀드까지…증권업계, 새 수익 공식 찾...",
-                  "url": "https://www.ddaily.co.kr/page/view/2026121409503751742",
+                  "title": "급락장 반등, 주도주 교체 주목…반도체, 낙폭 과대 업종 '가능성'",
+                  "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372444",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "연말 잇단 조사·공방…수세 몰린 영풍·MBK의 '3월 주총' 포석",
-                  "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907244",
+                  "title": "[2026결산/금융] 이자장사 넘어 성장금융으로…금융지주, 체질개선 시험...",
+                  "url": "https://www.ddaily.co.kr/page/view/2026121409344367757",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "조선 레버리지 ETF 8.26%↑…천연가스 인버스 ETN 11.98%↑",
-                  "url": "http://www.kjdaily.com/article.php?aid=1797654930695830276",
-                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 422: Unprocessable Entity)"
+                  "title": "[주末머니]\"손보사 배당 재개 기대 커진다...'톱픽'은 현대해상\"",
+                  "url": "https://view.asiae.co.kr/article/2026121716282388092",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 }
               ]
             }
@@ -181,73 +261,73 @@
               "source": "네이버 뉴스",
               "items": [
                 {
-                  "title": "대륙양행, 튜브확관기·세척장비 등 유지보수 관련 공구 출시",
-                  "url": "https://www.gasnews.com/news/articleView.html?idxno=128282",
+                  "title": "\"한국 우주전략, 독자 기술 개발 넘어 안보·외교·산업 통합해야\"",
+                  "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420150",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "동맹 다지고 시장 넓히고…李 대통령, 미·페루 순방 마무리",
-                  "url": "https://www.m-economynews.com/news/article.html?no=74605",
+                  "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+                  "url": "https://www.mk.co.kr/article/12238408",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "트럼프 \"대미 무역적자 900억달러\"…정상회담서 주한미군 철수 가능성까...",
-                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637764",
+                  "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+                  "url": "https://www.mk.co.kr/article/12238405",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "최윤범 고려아연 회장, 페루 순방 동참…핵심광물 협력 강화",
-                  "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787150",
+                  "title": "[리포트+] 정부가 단 하나의 제도만 바꿀 수 있다면?…스타트업 경영진...",
+                  "url": "https://www.venturesquare.net/1138631/",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "IPARK현대산업개발, 공정거래 평가 4년 연속 AA등급…협력사 상생 강화",
-                  "url": "https://www.dailyt.co.kr/article/view/dlt202612190001",
+                  "title": "안양시 노사민정협의회, 일·생활 균형 진단…사람 중심 AI 전환 논의",
+                  "url": "https://www.metroseoul.co.kr/article/20261218500483",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "전기차 보급 확대, 급속충전 인프라 확충이 관건",
-                  "url": "https://www.gokorea.kr/news/articleView.html?idxno=889839",
+                  "title": "[기자수첩] 중국은 로봇을 찍어내고 미국은 지능을 키운다…한국은 무엇...",
+                  "url": "http://www.inews24.com/view/2039298",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[ET시선]6G, 기술 넘어 산업 주도권 확보할 때",
-                  "url": "https://www.etnews.com/20261218000297",
+                  "title": "슬금슬금 핵추진 잠수함까지…일본, 5년간 방위비 554조로 대폭 증액",
+                  "url": "https://www.mk.co.kr/article/12238400",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "탈락 2년 만에..당진~아산 고속도로 다시 국가계획으로",
-                  "url": "https://www.idjnews.kr/news/articleView.html?idxno=304734",
+                  "title": "해킹범 징역 최대10년→20년…피해은닉한 기업엔 매출 3% 과징금",
+                  "url": "https://www.mk.co.kr/article/12238399",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[기획③] 상상이 가능한 도시, 전남광주…반도체 그 이상을 열어갈 도시",
-                  "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77571",
+                  "title": "[기자수첩] 현대차 10조 투자, 새만금의 미래는 '원팀 행정'에 달렸다",
+                  "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896304",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "진에어·에어부산·에어서울도 '한 지붕'…2차 재편 앞둔 항공시장[통합...",
-                  "url": "https://www.newsis.com/view/NISX20261217_0003913406",
-                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 403: Forbidden)"
-                },
-                {
-                  "title": "美 FDA, 카무루스 말단비대증 치료제 세 번째 승인 거절",
-                  "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632745",
+                  "title": "경북 포항시, K-로봇 산업 중심도시 도약…한국로봇융합연구원 펜타시티...",
+                  "url": "https://www.news2day.co.kr/article/20261219500021",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "삼성중공업, 美 전투함 정비 자격 땄다…MRO 수주전 합류",
-                  "url": "https://news.bizwatch.co.kr/article/industry/2026/12/18/0015",
+                  "title": "삼성·LG 글로벌 특허소송 새 국면···美 법원, 애플 배상액 사실상 전...",
+                  "url": "https://www.ekn.kr/web/view.php?key=20261219026205680",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[의령군 소식] 화정면 산업팀장 '헌혈 100회'-양성보건진료소 복지부장...",
-                  "url": "https://www.kpinews.kr/newsView/1065596089496918",
+                  "title": "광양 구봉산 파노라마 워크, 180억 민간투자 공공자산으로",
+                  "url": "https://www.ppss.kr/news/articleView.html?idxno=327590",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "국립한국해양대학교, 제1회 해사 사이버보안 인사이트 데이 행사 성공적...",
-                  "url": "https://www.etnews.com/20261219000034",
+                  "title": "“머라이어 캐리가 사라졌다”…獨 크리스마스 마켓에 울려 퍼진 ‘AI 캐...",
+                  "url": "https://biz.heraldcorp.com/article/10974172?ref=naver",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "멈춰선 본예산 심사..회복지원금 놓고 당진시의회 여야 대치",
+                  "url": "https://www.idjnews.kr/news/articleView.html?idxno=304729",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 }
               ]
@@ -258,41 +338,81 @@
           "category": "글로벌경제",
           "sections": [
             {
+              "source": "한국경제",
+              "items": [
+                {
+                  "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
+                  "url": "https://www.hankyung.com/article/2026121903517",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
+                  "url": "https://www.hankyung.com/article/202612199868i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우]",
+                  "url": "https://www.hankyung.com/article/202612199865i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "'빅쇼트' 버리의 절묘한 타이밍…무지성 산타랠리도 갈 수 있다?[월가 백브리핑]",
+                  "url": "https://www.hankyung.com/article/202612199826i",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "코인 띄우더니 정작 본인은…돈방석 앉은 트럼프 '투자 본능'",
+                  "url": "https://www.hankyung.com/article/2026121895041",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "美 테슬라 자율주행 택시 첫 충돌사고",
+                  "url": "https://www.hankyung.com/article/2026121895061",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                },
+                {
+                  "title": "일본은행, 기준금리 年1.5%로 인상…31년 만에 최고",
+                  "url": "https://www.hankyung.com/article/2026121895031",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
+                }
+              ]
+            },
+            {
               "source": "네이버 뉴스",
               "items": [
                 {
-                  "title": "최윤범 고려아연 회장, 페루 순방 동참…핵심광물 협력 강화",
-                  "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787150",
+                  "title": "\"한국 우주전략, 독자 기술 개발 넘어 안보·외교·산업 통합해야\"",
+                  "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420150",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[서학개미 레이더] 앤트로픽 21일 편입…23일 PCE·GDP가 분수령",
-                  "url": "http://coinreaders.com/279966",
+                  "title": "[기자수첩] 중국은 로봇을 찍어내고 미국은 지능을 키운다…한국은 무엇...",
+                  "url": "http://www.inews24.com/view/2039298",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末...",
-                  "url": "https://view.asiae.co.kr/article/2026121713575617545",
+                  "title": "[기자수첩] 현대차 10조 투자, 새만금의 미래는 '원팀 행정'에 달렸다",
+                  "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896304",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "앰코, 송도에 반도체 테스트동 준공",
-                  "url": "https://www.thelec.kr/news/articleView.html?idxno=67093",
+                  "title": "경북 포항시, K-로봇 산업 중심도시 도약…한국로봇융합연구원 펜타시티...",
+                  "url": "https://www.news2day.co.kr/article/20261219500021",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "[섹터포인트] 영업익 늘고 주가는 반토막…K조선, 수주 둔화 시험대",
-                  "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89557",
+                  "title": "삼성·LG 글로벌 특허소송 새 국면···美 법원, 애플 배상액 사실상 전...",
+                  "url": "https://www.ekn.kr/web/view.php?key=20261219026205680",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "트럼프, 대미 무역적자 압박…관세·3500억달러 투자 이행 '변수'",
-                  "url": "https://www.ziksir.com/news/articleView.html?idxno=157665",
+                  "title": "영업 힘 모으고 포용·보안 책임 세우고···우리금융 조직 재정비",
+                  "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262552",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 },
                 {
-                  "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마",
-                  "url": "https://www.bloter.net/news/articleView.html?idxno=681702",
+                  "title": "분야마다 엇갈리는 EU '탈중국' 정책의 저울···韓 제조업 수혜도 품목...",
+                  "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262494",
                   "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 404: Not Found)"
                 }
               ]
