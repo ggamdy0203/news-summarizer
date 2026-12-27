@@ -1,6 +1,307 @@
 {
   "entries": [
     {
+      "label": "오후 3시 다이제스트 · 2026-12-27",
+      "createdAt": "2026-12-27T06:59:18.663137Z",
+      "categories": [
+        {
+          "category": "부동산",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "제니, 옛 이라크 대사관 부지 200억 빌딩 매입…전액 현금",
+                  "url": "http://www.tvdaily.co.kr/read.php3?aid=17983544291815066010",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "블랙핑크 제니, 용산 200억 건물 부지+50억 빌라 전액 현금 매입",
+                  "url": "https://www.newsen.com/news_view.php?uid=202612271458460410",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "서울 아파트 상승폭 4개월 연속 축소",
+                  "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548433",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "부동산 상위 1% 기준 34억… 중위 가구와 자산 격차 20배",
+                  "url": "https://m.skyedaily.com/news_view.html?ID=316805",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "블랙핑크 제니, 200억 들여 옛 이라크 대사관 매입…부동산만 250억",
+                  "url": "http://www.stoo.com/article.php?aid=110568094416",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "내년 민간 아파트 분양 18만6461채 전망…올해 실적보다 3.5% 감소",
+                  "url": "https://www.donga.com/news/Economy/article/all/20261227/135271412/1",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "제니, 200억 현금으로 산 옛 이라크 대사관…부동산 전문가도 “잘 샀다...",
+                  "url": "https://www.sportsseoul.com/news/read/1658977?ref=naver",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "금융",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "토스, 임직원 4507명 개인정보 유출…美 보안업체 해킹 여파",
+                  "url": "https://www.fnnews.com/news/202612271527444324",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "\"엄마, 병원비 보험금 다 청구했어?\"…실손보험 확 달라진다",
+                  "url": "https://www.fnnews.com/news/202612270918405559",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "자영업자 빚 1100조 눈앞…금리 0.25%p 오르면 이자 1.9조↑",
+                  "url": "http://www.inews24.com/view/9992275",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "21세 초임하사관에게 월 51만원 계약?…종신보험 불완전판매 주의",
+                  "url": "https://www.segye.com/newsView/20261227507160?OutUrl=naver",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "세종행 맞서 조직적 대응 나선 한은…李대통령 “기득권 반발 극복해야...",
+                  "url": "https://www.joongang.co.kr/article/25491068",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "미·중은 AI로 돈 버는데…K-기술은 연구실서 '뱅뱅'",
+                  "url": "http://www.4th.kr/news/articleView.html?idxno=2124981",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "\"경기 하락·자금사정 바닥↓\"...제주 제조기업, 내년 경영은 '수비'에 ...",
+                  "url": "https://www.newsjeju.net/news/articleView.html?idxno=430368",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "네이버클라우드 해킹에 공공기관 200여 곳 영향…해커 형사고소 방침",
+                  "url": "https://www.jasm.co.kr/news/view/329240/?sc=Naver",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "네이버클라우드 해킹에 고객사 200여곳 영향…공격자 형사고소 추진",
+                  "url": "https://www.viva100.com/article/20261227500450",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "송구영신(送舊迎新)…2026 달라진 세모 풍경 속 새해 경제 소망",
+                  "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83464",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "충남 당진시, 지방보조금 전용계좌 취급 금융기관 확대",
+                  "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120000",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "달성군, 새마을금고중앙회 등 공공기관 4곳 유치 총력",
+                  "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569540",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "목원대, 놀이로 경제 가르치는 전문강사 양성",
+                  "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201800",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[기고] 반려견이 줄기 시작했다, 동물병원은 무엇을 준비해야 하나 : 김...",
+                  "url": "https://www.dailyvet.co.kr/news/column/309769",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "증권",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "'농슬라' 위기에 발 뗀 카카오모빌…투자금 100억 손절?",
+                  "url": "https://www.mt.co.kr/tech/2026/12/27/2026122714542891849",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "솔라나 ETF 30일 현금 분배…스테이킹 수익과 별개",
+                  "url": "http://coinreaders.com/281454",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
+                  "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "日 증권경제연구소 이사장 “韓도 워런 버핏식 투자 유입돼야”",
+                  "url": "https://www.mk.co.kr/article/12243570",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "한국 밸류업, 日과 닮았다? 조목조목 반박한 도쿄증권거래소",
+                  "url": "https://www.mk.co.kr/article/12243568",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,...",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "증시 대기자금 줄었는데 ‘빚투’ 늘어..신용융자 잔고, 26조원 돌파",
+                  "url": "https://kpenews.com/View.aspx?No=4375501",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "산업",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "KB금융, 11월까지 생산적금융 25조 공급…연간 목표 153% 달성",
+                  "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103912",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "하이브리드차값 오르고 전기차값 내렸다",
+                  "url": "https://www.newscj.com/news/articleView.html?idxno=3460955",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "中 공급과잉에 공장까지 닫았는데…4년 만에 볕 드는 스판덱스",
+                  "url": "https://www.etoday.co.kr/news/view/2665029",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "기후부, 고효율에너지 기자재 품목 확대…산업·가정 확산 노력",
+                  "url": "http://www.e-platform.net/news/articleView.html?idxno=108237",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "작년 1위 코스피, 올해는 4위로 ‘뚝’…반도체 독주에 상장사 70%는 수...",
+                  "url": "https://www.hani.co.kr/arti/economy/finance/1293826.html",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "예보 ‘공개토론’ㆍ한은 ‘국정조사’ 맞불…금융권 ‘세종 이전’ 반...",
+                  "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271354471730879",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "GS ITM, 국산 AIDC 기술 상용화 앞장…내년 상반기 자체 데이터센터 개소",
+                  "url": "https://www.etnews.com/20261226000077",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시...",
+                  "url": "https://www.etnews.com/20261227000055",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[ET시론]산업안보 시대, 정부 원팀 전략 시급",
+                  "url": "https://www.etnews.com/20261227000030",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[뉴스&쟁점] 공공기관 12곳 품은 울산…연관기업 유치 '새 변수'",
+                  "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1072029",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[단독] 前 IMF 수석 로고프 “원화 여전히 10% 이상 저평가⋯AI 거품 붕괴...",
+                  "url": "https://www.etoday.co.kr/news/view/2665514",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "을지로 지하상가 3㎞의 경제학",
+                  "url": "https://www.m-economynews.com/news/article.html?no=74627",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "\"금융중심지 하나일 이유 없다\"…김성주, 2차 공공기관 이전 반발에 반...",
+                  "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452919",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "문경, 경북 다섯 번째 국가지질공원 된다…전국 최다 보유",
+                  "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095635",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "글로벌경제",
+          "sections": [
+            {
+              "source": "네이버 뉴스",
+              "items": [
+                {
+                  "title": "더딘 회복세·높아지는 무역장벽…철강업계, 저성장 속 생존경쟁 나서",
+                  "url": "https://www.kbsm.net/news/view.php?idx=547634",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시...",
+                  "url": "https://www.etnews.com/20261227000055",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[단독] 前 IMF 수석 로고프 “원화 여전히 10% 이상 저평가⋯AI 거품 붕괴...",
+                  "url": "https://www.etoday.co.kr/news/view/2665514",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "\"1억 벌었는데 9100만 잃었다\"…외신도 놀란 올해 'K-증시' 롤러코스터",
+                  "url": "https://view.asiae.co.kr/article/2026122715445397103",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "日 증권경제연구소 이사장 “韓도 워런 버핏식 투자 유입돼야”",
+                  "url": "https://www.mk.co.kr/article/12243570",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "“국장 투자만 하라는 것 아냐”…개미 해외투자도 존중하는 日 정부",
+                  "url": "https://www.mk.co.kr/article/12243567",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                },
+                {
+                  "title": "[2027 경제전망] 4% 성장 바라보는 한국 경제…장밋빛 지표 속 불확실성...",
+                  "url": "https://www.ajunews.com/view/20261227123945603",
+                  "summary": "요약 내용을 생성하지 못했습니다. (HTTP Error 401: Unauthorized)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "label": "오전 10시 다이제스트 · 2026-12-27",
       "createdAt": "2026-12-27T01:14:32.717825Z",
       "categories": [
